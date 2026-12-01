@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Practice | Muskan Gupta</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/responsive.css" />
+    <style>
+      .practice-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .practice-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 25px;
+        transition: 0.3s;
+      }
+      .practice-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary);
+      }
+      .practice-number {
+        color: var(--primary);
+        font-size: 13px;
+        margin-bottom: 18px;
+      }
+      .practice-card h3 {
+        font-size: 19px;
+      }
+      .practice-card p {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.7;
+        min-height: 45px;
+      }
+      .practice-card a {
+        color: var(--secondary);
+        font-size: 13px;
+        font-weight: 600;
+      }
+      @media (max-width: 767px) {
+        .practice-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (min-width: 768px) and (max-width: 991px) {
+        .practice-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+    </style>
+  </head>
+  <body data-category="bootstrap">
+    <nav class="navbar">
+      <div class="container">
+        <a href="../../index.html" class="navbar-brand"
+          >muskan<span>.dev</span></a
+        >
+        <a href="../index.html" class="btn-outline-custom"
+          >Back to Learning Hub</a
+        >
+      </div>
+    </nav>
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">LEARNING & PRACTICE</p>
+          <h2>Bootstrap <span>Practice</span></h2>
+          <p>My Bootstrap components and layout exercises.</p>
+        </div>
+        <div class="practice-grid" id="learningItems"></div>
+      </div>
+    </section>
+    <script src="../../js/learning.js"></script>
+  </body>
+</html>
