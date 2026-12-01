@@ -19,6 +19,15 @@
     grid-template-columns: 1fr;
   }
 
+  .profile-link {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .profile-link h4,
+  .profile-link p {
+    overflow-wrap: anywhere;
+  }
   .hero-section {
     min-height: auto;
   }
