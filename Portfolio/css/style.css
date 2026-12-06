@@ -794,6 +794,7 @@ a {
   color: var(--muted);
   margin: 18px auto 28px;
   max-width: 500px;
+  line-height: 1.8;
 }
 
 .contact-actions {

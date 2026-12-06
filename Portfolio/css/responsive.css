@@ -132,4 +132,14 @@
   .contact-card {
     padding: 45px 18px;
   }
+
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-actions a {
+    width: 100%;
+    justify-content: center;
+  }
 }
