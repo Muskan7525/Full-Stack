@@ -549,7 +549,13 @@ a {
 }
 
 .learning-card {
+  display: block;
   padding: 27px;
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-decoration: none;
   transition: 0.3s;
 }
 
