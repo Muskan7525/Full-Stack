@@ -1,8 +1,9 @@
 const year = document.getElementById("year");
-year.textContent = new Date().getFullYear();
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
 
 const backToTop = document.getElementById("backToTop");
-
 window.addEventListener("scroll", function () {
   backToTop.style.display = window.scrollY > 400 ? "block" : "none";
 });
@@ -15,7 +16,6 @@ backToTop.addEventListener("click", function () {
 });
 
 const revealElements = document.querySelectorAll(".reveal");
-
 const observer = new IntersectionObserver(
   function (entries) {
     entries.forEach(function (entry) {
@@ -48,7 +48,6 @@ navLinks.forEach(function (link) {
 function showProfile(profile, button) {
   document.getElementById("github-profile").hidden = profile !== "github";
   document.getElementById("leetcode-profile").hidden = profile !== "leetcode";
-
   document.querySelectorAll(".profile-tab").forEach(function (tab) {
     tab.classList.remove("active");
   });

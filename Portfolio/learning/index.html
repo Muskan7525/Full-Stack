@@ -19,9 +19,20 @@
     <nav class="navbar">
       <div class="container">
         <a href="../index.html" class="navbar-brand">muskan<span>.dev</span></a>
-        <a href="../index.html" class="btn-outline-custom">
-          <i class="bi bi-arrow-left"></i> Back to Portfolio
-        </a>
+
+        <div class="d-flex align-items-center gap-3">
+          <button
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="Toggle theme"
+          >
+            <i class="bi bi-sun-fill"></i>
+          </button>
+
+          <a href="../index.html" class="btn-outline-custom">
+            <i class="bi bi-arrow-left"></i> Back to Portfolio
+          </a>
+        </div>
       </div>
     </nav>
 
@@ -74,5 +85,6 @@
         </div>
       </div>
     </section>
+    <script src="../js/theme.js"></script>
   </body>
 </html>

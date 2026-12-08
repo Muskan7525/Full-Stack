@@ -336,6 +336,7 @@ if (category && container) {
     const link = document.createElement("a");
     link.href = "../../../" + item[2];
     link.target = "_blank";
+    link.rel = "noopener noreferrer";
     link.textContent = "Open Practice ";
 
     const icon = document.createElement("i");

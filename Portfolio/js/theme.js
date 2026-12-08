@@ -1,27 +1,31 @@
 const themeToggle = document.getElementById("themeToggle");
-const savedTheme = localStorage.getItem("portfolio-theme");
 
-if (savedTheme) {
-  document.documentElement.setAttribute("data-theme", savedTheme);
-}
+if (themeToggle) {
+  const savedTheme = localStorage.getItem("portfolio-theme");
 
-function updateThemeIcon() {
-  const currentTheme = document.documentElement.getAttribute("data-theme");
+  if (savedTheme === "light" || savedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", savedTheme);
+  }
 
-  themeToggle.innerHTML =
-    currentTheme === "light"
-      ? '<i class="bi bi-moon-stars-fill"></i>'
-      : '<i class="bi bi-sun-fill"></i>';
-}
+  function updateThemeIcon() {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
 
-updateThemeIcon();
-
-themeToggle.addEventListener("click", function () {
-  const currentTheme = document.documentElement.getAttribute("data-theme");
-  const newTheme = currentTheme === "light" ? "dark" : "light";
-
-  document.documentElement.setAttribute("data-theme", newTheme);
-  localStorage.setItem("portfolio-theme", newTheme);
+    themeToggle.innerHTML =
+      currentTheme === "light"
+        ? '<i class="bi bi-moon-stars-fill"></i>'
+        : '<i class="bi bi-sun-fill"></i>';
+  }
 
   updateThemeIcon();
-});
+
+  themeToggle.addEventListener("click", function () {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
+
+    const newTheme = currentTheme === "light" ? "dark" : "light";
+
+    document.documentElement.setAttribute("data-theme", newTheme);
+    localStorage.setItem("portfolio-theme", newTheme);
+
+    updateThemeIcon();
+  });
+}
