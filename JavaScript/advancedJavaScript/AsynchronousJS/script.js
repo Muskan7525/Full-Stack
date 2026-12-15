@@ -1,4 +1,4 @@
-Asyncronous Java script
+//Asyncronous Java script
 
 function abc(x) {
   console.log(x);
@@ -18,7 +18,7 @@ abc(8);
 abc(9);
 abc(10);
 
-CallBack Hell
+//CallBack Hell
 
 function getData(D, nextData) {
 
