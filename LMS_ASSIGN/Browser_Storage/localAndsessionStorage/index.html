@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>RICR Temporary Course Activity Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>RICR Temporary Course Activity Tracker</h2>
+
+      <label>Current Lesson:</label>
+      <input type="text" id="lesson" placeholder="Enter lesson name" />
+
+      <label>Activity Step:</label>
+      <input type="number" id="step" placeholder="Enter activity step" />
+
+      <button onclick="saveProgress()">Save Progress</button>
+
+      <button onclick="restoreProgress()">Restore Progress</button>
+
+      <button onclick="removeProgress()">Remove Progress</button>
+
+      <button onclick="clearSessionData()">Clear Session Data</button>
+
+      <div id="output">Your progress will appear here.</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
