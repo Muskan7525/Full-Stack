@@ -8,12 +8,12 @@ function LoginForm() {
     <form className="login-form" onSubmit={handleSubmit}>
       <div>
         <label>Email Address</label>
-        <input type="email" placeholder="Enter your email" required />
+        <input type="email" placeholder="Enter your email" autoComplete="username" required />
       </div>
 
       <div>
         <label>Password</label>
-        <input type="password" placeholder="Enter your password" required />
+        <input type="password" placeholder="Enter your password" autoComplete="current-password" required />
       </div>
 
       <div className="login-options">
