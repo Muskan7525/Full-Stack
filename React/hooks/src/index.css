@@ -1,1 +1,113 @@
-@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f0ff;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.auth-card {
+  width: 380px;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.auth-card h1 {
+  text-align: center;
+  color: #6845d8;
+  margin-bottom: 10px;
+}
+
+.auth-card p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.login-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: #6845d8;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  background: #6845d8;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.login-form button:hover {
+  background: #5031b5;
+}
+
+@media (max-width: 850px) {
+  .auth-container {
+    flex-direction: column;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 380px;
+  }
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+.login-options input {
+  width: auto;
+  margin: 0;
+  accent-color: #6845d8;
+}
+
+.login-options a {
+  color: #6845d8;
+  text-decoration: none;
+}
