@@ -1,11 +1,14 @@
-import { useState, createContext, Children, useContext } from "react";
+import { useState, createContext, useContext } from "react";
+
 const ThemeContext = createContext();
-export const ThemeProvider = ({ Children }) => {
+
+export const ThemeProvider = ({ children }) => {
   const [isDark, setIsDark] = useState(false);
+
   const value = { isDark, setIsDark };
 
   return (
-    <ThemeContext.Provider value={value}>{Children}</ThemeContext.Provider>
+    <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
   );
 };
 
